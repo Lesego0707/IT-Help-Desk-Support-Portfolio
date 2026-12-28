@@ -24,9 +24,8 @@ The purpose was to establish a system baseline before performing further trouble
 | BIOS Date | 18 October 2024 |
 
 ### System Information Evidence
-<img width="1245" height="610" alt="System information" src="https://github.com/user-attachments/assets/d324c69f-c850-4506-b470-baec89495e2e" />
 
-![System Information](evidence/01-system-information.png)
+<img width="1245" height="610" alt="System information" src="https://github.com/user-attachments/assets/d324c69f-c850-4506-b470-baec89495e2e" />
 
 *Figure 1: Windows System Information displaying the computer's operating system and hardware specifications.*
 
@@ -50,16 +49,15 @@ The following Device Manager categories were inspected:
 **Observation:** No warning symbols or immediately visible device errors were identified in the inspected categories.
 
 ### Device Manager Evidence
+
 <img width="1366" height="720" alt="Device Manager" src="https://github.com/user-attachments/assets/f307a81c-d6d0-47b5-8137-4a5306baf6ae" />
 
-![Device Manager](evidence/02-device-manager.png)
 
 *Figure 2: Device Manager showing the inspected hardware categories.*
 
 ### Hardware and Performance Evidence
-<img width="1366" height="719" alt="System-Hardware-Perfomance" src="https://github.com/user-attachments/assets/93911fad-a34f-4b85-bb1b-080b4225554c" />
 
-![System Hardware and Performance](evidence/03-system-hardware-performance.png)
+<img width="1366" height="719" alt="System-Hardware-Perfomance" src="https://github.com/user-attachments/assets/93911fad-a34f-4b85-bb1b-080b4225554c" />
 
 *Figure 3: System hardware and performance information collected during the inspection.*
 

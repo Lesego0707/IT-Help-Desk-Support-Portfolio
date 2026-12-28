@@ -23,6 +23,12 @@ The purpose was to establish a system baseline before performing further trouble
 | BIOS Version | EM_IDL8329_16M_496b_SUB19_V1.0.3 |
 | BIOS Date | 18 October 2024 |
 
+### System Information Evidence
+
+![System Information](evidence/01-system-information.png)
+
+*Figure 1: Windows System Information displaying the computer's operating system and hardware specifications.*
+
 ## 2. Tools Used
 
 - Windows System Information (msinfo32)
@@ -41,6 +47,18 @@ The following Device Manager categories were inspected:
 - Monitors
 
 **Observation:** No warning symbols or immediately visible device errors were identified in the inspected categories.
+
+### Device Manager Evidence
+
+![Device Manager](evidence/02-device-manager.png)
+
+*Figure 2: Device Manager showing the inspected hardware categories.*
+
+### Hardware and Performance Evidence
+
+![System Hardware and Performance](evidence/03-system-hardware-performance.png)
+
+*Figure 3: System hardware and performance information collected during the inspection.*
 
 ## 4. Initial Findings
 

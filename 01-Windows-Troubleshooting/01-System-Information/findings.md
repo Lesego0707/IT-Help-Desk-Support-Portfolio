@@ -23,17 +23,20 @@ The purpose was to establish a system baseline before performing further trouble
 | BIOS Version | EM_IDL8329_16M_496b_SUB19_V1.0.3 |
 | BIOS Date | 18 October 2024 |
 
+
 ### System Information Evidence
 
 <img width="1245" height="610" alt="System information" src="https://github.com/user-attachments/assets/d324c69f-c850-4506-b470-baec89495e2e" />
 
 *Figure 1: Windows System Information displaying the computer's operating system and hardware specifications.*
 
+
 ## 2. Tools Used
 
 - Windows System Information (msinfo32)
 - Windows Device Manager (devmgmt.msc)
 - Windows Task Manager
+
 
 ## 3. Hardware Inspection
 
@@ -48,6 +51,7 @@ The following Device Manager categories were inspected:
 
 **Observation:** No warning symbols or immediately visible device errors were identified in the inspected categories.
 
+
 ### Device Manager Evidence
 
 <img width="1366" height="720" alt="Device Manager" src="https://github.com/user-attachments/assets/f307a81c-d6d0-47b5-8137-4a5306baf6ae" />
@@ -55,11 +59,13 @@ The following Device Manager categories were inspected:
 
 *Figure 2: Device Manager showing the inspected hardware categories.*
 
+
 ### Hardware and Performance Evidence
 
 <img width="1366" height="719" alt="System-Hardware-Perfomance" src="https://github.com/user-attachments/assets/93911fad-a34f-4b85-bb1b-080b4225554c" />
 
 *Figure 3: System hardware and performance information collected during the inspection.*
+
 
 ## 4. Initial Findings
 
@@ -68,6 +74,7 @@ The inspection established that the computer runs Windows 11 Home with an Intel 
 No visible Device Manager warning symbols were identified during the inspection.
 
 The installed RAM is relatively limited for Windows 11, making memory utilisation an important area to monitor during future performance investigations.
+
 
 ## 5. Troubleshooting Knowledge Check
 

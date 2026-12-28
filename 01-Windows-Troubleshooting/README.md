@@ -21,7 +21,7 @@ Inspected Windows system specifications and hardware components using Windows Sy
 - Exercise 02: Windows Performance Troubleshooting
 - Exercise 03: Device Manager Troubleshooting
 - Exercise 04: Windows Update Troubleshooting
-- Exercise 05: Event Viewer Investigation
+- Exercise 05: Event Viewer Investigation.
 
 ## Skills Practised
 

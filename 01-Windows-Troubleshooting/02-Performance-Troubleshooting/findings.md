@@ -2,11 +2,9 @@
 
 ## Project Overview
 
-This exercise involved investigating a Windows 11 computer experiencing slow performance.
+In this exercise, I investigated a Windows 11 computer that was experiencing slow performance.
 
-The investigation focused on identifying resource-intensive applications, monitoring CPU, memory and disk utilisation, and performing a controlled troubleshooting action.
-
-The objective was to identify a possible cause of poor performance and assess whether the troubleshooting action improved system responsiveness.
+The purpose was to check which system resources were being used, identify applications using the most resources and monitor the computer's performance.
 
 ## 1. Lab Environment
 
@@ -16,108 +14,131 @@ The objective was to identify a possible cause of poor performance and assess wh
 | Processor | Intel N100 |
 | Installed RAM | 4 GB |
 | Storage | 119 GB SSD |
-| Tool Used | Windows Task Manager |
+| Tools Used | Task Manager and Windows Security |
 
-## 2. Initial Performance Assessment
+## 2. Initial Performance Check
 
-Task Manager was used to establish the initial system performance baseline.
+I opened Task Manager to check the computer's CPU, memory and disk usage.
 
-| Resource | Initial Usage |
+The initial readings were:
+
+| Resource | Usage |
 |---|---:|
-| CPU | 90% |
-| Memory | 95% |
-| Disk | 76% |
+| CPU | 82% |
+| Memory | 88% |
+| Disk | 91% |
 
-The following applications were identified among the highest memory-consuming processes:
+The readings showed that the computer was using a high amount of its available resources.
 
-- Google Chrome
-- Microsoft Defender
-- Splunk
+## 3. Checking Memory Usage
 
-Google Chrome displayed 14 processes in Task Manager.
+I sorted the processes in Task Manager by memory usage to identify which applications and background processes were using the most RAM.
 
-## 3. Memory Investigation
+The top three processes were:
 
-The following memory measurements were recorded:
-
-| Measurement | Finding |
+| Process | Memory Usage |
 |---|---:|
-| Installed RAM | 4 GB |
-| In Use | 3.5 GB |
-| Available | 404 MB |
-| Committed | 10.4 / 13.4 GB |
+| Microsoft Antimalware | 140.6 MB |
+| Windows Explorer | 54.8 MB |
+| Google Chrome | 53.8 MB |
 
-The findings indicated high memory utilisation and limited available physical memory.
+Microsoft Antimalware was using the most memory among these three processes.
 
-Committed memory represents virtual memory committed by Windows, backed by physical RAM and the page file. It does not represent installed physical RAM.
+## 4. Checking CPU Usage
 
-## 4. User Impact
+I also sorted the processes by CPU usage to identify which processes were using the most processing power.
 
-During the investigation, the computer began experiencing performance problems.
+The results were:
 
-Observed symptoms included:
+| Process | CPU Usage |
+|---|---:|
+| Microsoft Antimalware | 20.4% |
+| Windows Explorer | 6.3% |
+| Google Chrome | 0% |
 
-- Mouse cursor intermittently disappearing and behaving unpredictably.
-- Applications taking longer to load.
-- Delayed system responses.
-- High memory utilisation.
+Microsoft Antimalware was using the most CPU among the three processes.
 
-These symptoms indicated that the resource utilisation was affecting the user's experience.
+## 5. Checking Windows Security
 
-## 5. Troubleshooting Action
+I opened Windows Security to check whether the computer had any reported security threats.
 
-Google Chrome was identified as a possible contributor to high resource utilisation.
+The results were:
 
-Before taking action, work was saved and Chrome was closed completely.
+| Security Check | Result |
+|---|---|
+| Current Threats | No threats |
+| Scan Status | No action needed |
+| Last Scan | 11 November 2026 |
 
-Microsoft Defender and Splunk were left running.
+Windows Security did not report any current threats or require any action.
 
-The computer was then monitored again using Task Manager to assess whether performance improved.
+## 6. Checking Performance Again
 
-## 6. Performance Comparison
+After the initial investigation, I returned to Task Manager to check the computer's performance again.
 
-The following measurements were recorded after closing Google Chrome:
+The new readings were:
 
-| Resource | Before | After |
+| Resource | Initial Reading | Current Reading |
 |---|---:|---:|
-| CPU | 90% | 77% |
-| Memory | 95% | 88% |
-| Disk | 76% | 66% |
+| CPU | 82% | 7% |
+| Memory | 88% | 87% |
+| Disk | 91% | 1% |
 
-All three resource measurements decreased after Chrome was closed.
+CPU and disk usage had decreased significantly.
 
-The computer also became more responsive:
-- The mouse cursor became stable.
-- Applications loaded faster.
-- General system responsiveness improved.
+Memory usage remained high at 87%, with approximately 3.2 GB of RAM in use.
 
-## 7. Findings and Analysis
+## 7. Findings
 
-Closing Google Chrome coincided with a reduction in CPU, memory and disk utilisation.
+During the investigation, I found that:
 
-The improvement in system responsiveness suggests that Chrome was contributing to the computer's performance problems.
+- CPU and disk usage were initially high.
+- Microsoft Antimalware was the highest resource-consuming process among the three processes checked.
+- Windows Security reported no current threats.
+- CPU and disk usage decreased during later monitoring.
+- Memory usage remained high.
 
-However, resource utilisation remained relatively high after the troubleshooting action.
+The results show that the computer's resource usage changed during the investigation. However, I could not confirm the exact cause of the original performance problem.
 
-Further investigation would therefore be required to establish whether other applications or background processes were contributing to the remaining resource pressure.
+Further investigation would be needed to identify the main cause.
 
-An immediate RAM upgrade was not recommended because the investigation first focused on identifying and addressing possible software-related causes.
+## 8. What I Learned
 
-## 8. Lessons Learned
+- How to use Task Manager to check CPU, memory and disk usage.
+- How to identify processes using the most resources.
+- How to check the computer's security status.
+- How to compare system performance readings.
+- Why it is important to investigate a problem before deciding on a solution.
+- Why checking performance again helps to understand whether conditions have changed.
 
-- How to use Task Manager to monitor CPU, memory and disk utilisation.
-- How to identify resource-intensive applications.
-- How to investigate memory usage and committed memory.
-- Why high resource utilisation should be assessed alongside actual user symptoms.
-- Why users should save their work before applications are closed.
-- How to perform a controlled troubleshooting action.
-- Why performance should be measured again after making a change.
-- Why an improvement does not necessarily mean the underlying issue is completely resolved.
+## 9. Evidence
 
-## 9. Exercise Status
+### Initial CPU Performance
+<img width="1366" height="720" alt="initial-CPU-performance" src="https://github.com/user-attachments/assets/7a3ae5a8-5341-4084-a9b3-9833e2866209" />
 
-**Completed:** Initial performance assessment, memory investigation, controlled troubleshooting action and post-troubleshooting performance comparison.
+### Initial Memory Performance
+<img width="1366" height="720" alt="initial-memory-performance" src="https://github.com/user-attachments/assets/f2ca4cd3-0ed5-4434-882a-658ee099fbe7" />
 
-**Outcome:** System responsiveness improved after closing Google Chrome, although resource utilisation remained relatively high.
+### Initial Disk Performance
+<img width="1366" height="720" alt="Initial-Disk-performance" src="https://github.com/user-attachments/assets/ffe85987-c23b-4633-8f7c-02355d7f8363" />
 
-**Next exercise:** Device Manager Troubleshooting.
+### Top Memory-Consuming Processes
+<img width="1366" height="720" alt="Top 3 memory consuming processes" src="https://github.com/user-attachments/assets/dd6e7169-c051-4ad0-b109-6ba0313fcb36" />
+
+### Windows Security Status
+<img width="1366" height="720" alt="windows security status" src="https://github.com/user-attachments/assets/59fc2dd0-43a7-44a0-880c-be9022480e96" />
+
+### Current CPU Performance
+<img width="1366" height="720" alt="Current CPU performence" src="https://github.com/user-attachments/assets/9d78648e-7ba2-4d5a-9403-8625fdd31a50" />
+
+### Current Memory Performance
+<img width="1366" height="720" alt="Current Memory performance" src="https://github.com/user-attachments/assets/e9e30daa-517f-4390-b770-1dbf008acb6c" />
+
+### Current Disk Performance
+<img width="1366" height="720" alt="current disk performance" src="https://github.com/user-attachments/assets/3eaad56c-e96c-4389-930a-c61262a96577" />
+
+## 10. Exercise Status
+
+**Status:** Completed.
+
+**Outcome:** I investigated system resource usage, identified the processes using the most CPU and memory, checked Windows Security and monitored performance again.

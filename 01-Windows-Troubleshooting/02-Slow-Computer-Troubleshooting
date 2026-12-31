@@ -1,1 +1,93 @@
+# Exercise 02: Slow Computer Troubleshooting
 
+## Project Overview
+
+This exercise involved investigating a Windows 11 computer experiencing slow performance.
+
+The reported symptoms included:
+- Applications taking longer than usual to load.
+- Slow system response.
+- Mouse cursor freezing or becoming difficult to control.
+
+The objective was to investigate system resource usage, identify possible contributing factors and assess the computer's performance.
+
+## 1. Initial Performance Investigation
+
+I opened Task Manager using `Ctrl + Shift + Esc` and inspected the Processes tab.
+
+### Initial Findings
+
+| Resource | Usage |
+|---|---:|
+| CPU | 82% |
+| Memory | 88% |
+| Disk | 91% |
+
+These results showed high resource utilisation, particularly memory and disk usage.
+
+## 2. Process Investigation
+
+I investigated the processes consuming system resources.
+
+Microsoft Defender Antimalware was identified as a significant resource-consuming process.
+
+Observed usage included:
+- CPU usage: 37.5%
+- Disk activity: 6.5 MB/s
+
+## 3. Windows Security Investigation
+
+I opened Windows Security to investigate whether Microsoft Defender was performing a scan.
+
+Findings:
+- A security scan was currently running.
+- No current threats were reported.
+- The last recorded scan date was 11 November 2026.
+
+## 4. Performance Monitoring
+
+After approximately two minutes, I checked Task Manager again.
+
+| Resource | Usage |
+|---|---:|
+| CPU | 86% |
+| Memory | 84% |
+| Disk | 96% |
+
+Resource utilisation remained high during monitoring.
+
+## 5. Analysis
+
+The investigation identified high CPU, memory and disk utilisation.
+
+Microsoft Defender was performing a security scan and was consuming system resources during the investigation.
+
+The scan may have contributed to the computer's slow performance. However, further investigation would be required to establish whether it was the only contributing factor.
+
+## 6. Troubleshooting Approach
+
+The investigation followed these steps:
+
+1. Identified and recorded the reported symptoms.
+2. Opened Task Manager to inspect system resource usage.
+3. Identified processes consuming significant resources.
+4. Checked Windows Security for an active scan.
+5. Monitored system performance again.
+
+I did not disable Microsoft Defender or interrupt the security scan.
+
+## 7. Lessons Learned
+
+- Task Manager helps identify resource utilisation and processes affecting system performance.
+- High memory usage can affect responsiveness, particularly on computers with limited RAM.
+- Background activities, such as antivirus scans, can contribute to high CPU and disk usage.
+- A high resource reading does not automatically identify the root cause of a problem.
+- Troubleshooting requires investigation and monitoring before deciding on a resolution.
+
+## 8. Conclusion
+
+The investigation identified consistently high system resource utilisation, with Microsoft Defender actively performing a security scan.
+
+The findings suggest that background scanning activity may have contributed to the reported performance problems.
+
+Further monitoring and retesting would be necessary to confirm whether performance improves after the scan completes.
